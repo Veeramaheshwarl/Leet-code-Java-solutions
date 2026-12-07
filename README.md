@@ -6,9 +6,30 @@ Consistent practice of Data Structures and Algorithms using Java, with solutions
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/0268-missing-number/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2413-smallest-even-multiple](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/0268-missing-number/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/0268-missing-number/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/0268-missing-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/0268-missing-number/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Veeramaheshwarl/Leet-code-Java-solutions/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
